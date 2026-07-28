@@ -4,6 +4,9 @@ __pycache__/
 venv/
 .idea/
 .vscode/
+.pytest_cache/
+.coverage
+htmlcov/
 
-report_june.xlsx
-control_report.xlsx
+# Generated reporting artifacts; synthetic source samples stay versioned.
+outputs/
